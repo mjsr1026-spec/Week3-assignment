@@ -4,6 +4,7 @@ class Program
     {
         PrintTransmission("System ready");
         PrintTransmission("Dock", "Gate unlocked");
+        PrintTransmission("Dock", "authorized access", true);
 
         // TODO: Kall også din tredje overload.
     }
@@ -19,4 +20,10 @@ class Program
     }
 
     // TODO: Lag tredje overload.
+
+    static void PrintTransmission(string sender, string message, bool isAuthorized)
+    {
+        
+        Console.WriteLine($"[{sender}] {message} {isAuthorized}");
+    }
 }

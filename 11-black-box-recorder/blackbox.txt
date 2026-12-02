@@ -1,0 +1,3 @@
+system started
+system running
+system completed

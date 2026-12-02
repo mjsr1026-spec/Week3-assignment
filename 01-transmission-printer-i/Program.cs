@@ -8,10 +8,13 @@ class Program
     static void PrintTransmission(string message)
     {
         // TODO
+        Console.WriteLine($"[UNKNOW] {message}");
     }
 
     static void PrintTransmission(string sender, string message)
     {
         // TODO
+        Console.WriteLine($"[{sender}] {message}");
     }
+    
 }
